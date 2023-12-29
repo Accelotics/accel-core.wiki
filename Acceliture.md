@@ -1,0 +1,1 @@
+Developing a full-stack web application to save and track the budget of Accelotics.
